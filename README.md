@@ -223,7 +223,7 @@ WSP is defined against these older ideas, so they are useful context. They are *
 | Medical Imaging | [2611.12066](https://arxiv.org/abs/2611.12066) | W | CNNs, 4 modalities | [code](https://github.com/MaximilianLindholz/weight-space-programming-medical) |
 | W-ISA | [2611.13232](https://arxiv.org/abs/2611.13232) | E | LLM runtime | — |
 | EEG/ECG | [2611.13758](https://arxiv.org/abs/2611.13758) | W/E | Biosignals | [site](https://daravaram.github.io/BioWSP) |
-| Interpretable WSP (iWSP) | [2611.18114](https://arxiv.org/abs/2611.18114) | W | Transformers, brain encoding | [code](https://github.com/csinva/weight-space-programming-autoresearch) |
+| Interpretable WSP (iWSP) | [2611.18114](https://arxiv.org/abs/2611.18114) | W/E | Transformers, brain encoding | [code](https://github.com/csinva/weight-space-programming-autoresearch) |
 | WeightBench | [2611.18553](https://arxiv.org/abs/2611.18553) | R/W/E | 2K–7B nets | [code](https://github.com/Aayush-Marasini/WeightBench) |
 | Materials Science | [2611.22013](https://arxiv.org/abs/2611.22013) | W | Property predictors | [code](https://github.com/sheikhahnaf/weightspace-programming-for-material-science) |
 | No-Transformer | [2611.22055](https://arxiv.org/abs/2611.22055) | W | LLM-designed arch. | [code](https://github.com/effl-lab/Weight-Space-Programming) |
