@@ -228,7 +228,7 @@ WSP is defined against these older ideas, so they are useful context. They are *
 | Materials Science | [2611.22013](https://arxiv.org/abs/2611.22013) | W | Property predictors | [code](https://github.com/sheikhahnaf/weightspace-programming-for-material-science) |
 | No-Transformer | [2611.22055](https://arxiv.org/abs/2611.22055) | W | LLM-designed arch. | [code](https://github.com/effl-lab/Weight-Space-Programming) |
 | VLM Repair | [2611.23615](https://arxiv.org/abs/2611.23615) | R/E | VLMs (critique) | — |
-| Ethical Priorities | [2611.24330](https://arxiv.org/abs/2611.24330) | E | Text readers | [code](https://github.com/kaiji123/wsp-safety) |
+| Ethical Priorities | [2611.24330](https://arxiv.org/abs/2611.24330) | E | Text readers | — |
 | WeightCode | [2611.25476](https://arxiv.org/abs/2611.25476) | E/W | Seq2seq, ViT, ImageNet | [code](https://github.com/Gen-Verse/WeightCode) |
 | Image-Restoration (conjecture) | [2611.04268](https://arxiv.org/abs/2611.04268) | E | Diffusion restoration | — |
 | FedReason | [2611.08383](https://arxiv.org/abs/2611.08383) | R/W | Federated learning | — |
